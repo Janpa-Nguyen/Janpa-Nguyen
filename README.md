@@ -1,16 +1,43 @@
-## Hi there 👋
 
-<!--
-**Janpa-Nguyen/Janpa-Nguyen** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<div align="center">
 
-Here are some ideas to get you started:
+# JANPA NGUYEN
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### MECHATRONICS ENGINEERING
+
+*Design · Build · Engineer*
+
+<img src="./logo.webp" width="180" alt="Technical Emblem"/>
+
+</div>
+
+---
+
+## 01 — Engineering Profile
+
+Exploring the intersection of mechanics,
+electronics and intelligent systems.
+
+## 02 — Engineering Interests
+
+- Robotics & Automation
+- Embedded Systems
+- PCB Design
+- Mechanical Design
+- Unmanned Aerial Vehicles
+
+## 03 — Featured Project
+
+[UAV_NO-GPS_Project](https://github.com/Janpa-Nguyen/UAV_NO-GPS_Project)
+
+## 04 — Connect
+
+[GitHub](https://github.com/Janpa-Nguyen)
+
+---
+
+<div align="center">
+
+**Precision in Engineering. Creativity in Design.**
+
+</div>
